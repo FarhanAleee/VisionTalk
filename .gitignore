@@ -1,0 +1,63 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+secrets*.json
+credentials*.json
+
+# Dataset and archive files
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Model artifacts and checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary output
+*.log
+logs/
+tmp/
+temp/
+
+# Streamlit local state
+.streamlit/secrets.toml
+
+# Optional local build output
+build/
+dist/
+*.egg-info/

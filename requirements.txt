@@ -1,0 +1,11 @@
+# Core packages (install these first)
+pillow
+numpy
+matplotlib
+nltk
+tqdm
+streamlit
+
+# PyTorch - install separately using install_pytorch.py
+# torch
+# torchvision
